@@ -13,7 +13,7 @@ Design validé : une liste par projet, provenance discrète dans les sessions, s
 
 ## Connexion distante
 
-Installer Node 22+, tmux et une version de Ledge avec `ledge bridge` sous le compte utilisateur du serveur, puis exécuter `ledge setup`. Le daemon local doit également disposer du transport SSH. Depuis le WSL utilisé par Ledge, vérifier une première fois l'accès et approuver la clé du serveur :
+Installer Node 22.13+, tmux et une version de Ledge avec `ledge bridge` sous le compte utilisateur du serveur, puis exécuter `ledge setup`. Le daemon local doit également disposer du transport SSH. Depuis le WSL utilisé par Ledge, vérifier une première fois l'accès et approuver la clé du serveur :
 
 ```sh
 ssh dev-server 'bash -lc "command -v ledge"'
